@@ -1,4 +1,4 @@
-# 🐳 KernelSight
+# 🐳 KernelSight 
 
 A lightweight container management system built from scratch using Linux cgroups v2 and namespaces. Features an interactive CLI and real-time monitoring dashboard.
 
